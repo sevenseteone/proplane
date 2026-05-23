@@ -1,0 +1,6 @@
+{
+  "name": "Visualizador de Móveis Planejados 3D",
+  "description": "Visualizador interativo de projetos 3D para móveis planejados de escritório comercial, com extração de medidas, detalhes das peças e geração automática da lista de materiais e plano de corte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
